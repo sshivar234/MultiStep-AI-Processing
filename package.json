@@ -1,0 +1,23 @@
+{
+  "name": "buildfunctions-workflow-orchestrator",
+  "version": "1.0.0",
+  "description": "Buildfunctions AI-Assisted Workflow Orchestrator Challenge",
+  "type": "module",
+  "main": "dist/main.js",
+  "types": "dist/main.d.ts",
+  "scripts": {
+    "dev": "tsc --watch",
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "start": "node dist/main.js",
+    "test": "node dist/main.js",
+    "clean": "node scripts/clean-and-make-template.js"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "author": "Buildfunctions"
+}
